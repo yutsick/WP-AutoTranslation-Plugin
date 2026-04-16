@@ -1,0 +1,125 @@
+/**
+ * Auto Translate DeepL - Admin Styles
+ *
+ * @package AutoTranslateDeepL
+ * @author  Taras Yurchyshyn
+ */
+
+/* Settings page layout */
+.atd-settings {
+    max-width: 800px;
+}
+
+/* API key field */
+.atd-api-key-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.atd-api-key-wrapper input[type="password"],
+.atd-api-key-wrapper input[type="text"] {
+    max-width: 400px;
+}
+
+#atd-toggle-key .dashicons {
+    line-height: 1.4;
+}
+
+/* Status message */
+.atd-status-message {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 3px;
+    font-size: 13px;
+    line-height: 1.5;
+    transition: opacity 0.3s ease;
+}
+
+.atd-status-message.atd-status-success {
+    color: #0a6b2e;
+    background: #e6f4ea;
+}
+
+.atd-status-message.atd-status-error {
+    color: #8b1a1a;
+    background: #fce8e8;
+}
+
+.atd-status-message.atd-status-loading {
+    color: #6b5900;
+    background: #fff8e1;
+}
+
+/* Language grid */
+.atd-languages-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 8px;
+    max-width: 720px;
+}
+
+.atd-lang-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 14px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.atd-lang-item:hover:not(.atd-lang-disabled) {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.atd-lang-item input[type="checkbox"] {
+    margin: 0;
+}
+
+.atd-lang-disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    background: #f9f9f9;
+}
+
+.atd-lang-disabled:hover {
+    border-color: #ddd;
+    box-shadow: none;
+}
+
+.atd-lang-label {
+    flex: 1;
+    font-size: 13px;
+}
+
+/* Badges */
+.atd-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+}
+
+.atd-badge-soon {
+    background: #e8eaf6;
+    color: #3949ab;
+}
+
+.atd-badge-source {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.atd-badge-warning {
+    background: #fff3e0;
+    color: #e65100;
+}
